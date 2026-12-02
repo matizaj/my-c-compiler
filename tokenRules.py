@@ -13,6 +13,6 @@ TOKEN_RULES = [
     (TokenType.OPEN_PARE, re.compile(r"\(")),
     (TokenType.CLOSE_PARE, re.compile(r"\)")),
     (TokenType.OPEN_BRACE, re.compile(r"\{")),
-    (TokenType.CLOSE_PARE, re.compile(r"\}")),
+    (TokenType.CLOSE_BRACE, re.compile(r"\}")),
     (TokenType.SEMICOLON, re.compile(r";")),
 ]
